@@ -4,7 +4,6 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
-  Asterisk,
   ShieldCheck,
   Star,
   Truck,
@@ -31,7 +30,6 @@ export function AboutSection({ onRequestQuote }: AboutSectionProps) {
           className="mb-10 max-w-2xl"
         >
           <div className="mb-3 inline-flex items-center gap-1.5 text-xs font-bold tracking-wider text-[#093424] uppercase">
-            <Asterisk className="h-3.5 w-3.5 text-[#093424]" />
             <span>ABOUT US</span>
           </div>
           <h2 className="text-3xl leading-tight font-bold tracking-tight text-[#093424] sm:text-4xl">
@@ -96,10 +94,10 @@ export function AboutSection({ onRequestQuote }: AboutSectionProps) {
                 transition={{ duration: 0.45, delay: 0.12 }}
                 whileHover={{ y: -3 }}
               >
-                <Card className="h-full rounded-2xl border-0 bg-[#093424] text-white shadow-xs">
+                <Card className="h-full rounded-2xl border-0 bg-[#0F5746] text-white shadow-xs">
                   <CardContent className="flex h-full flex-col justify-between p-6">
                     <div className="flex items-center justify-between">
-                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#124A34] text-[#A5F14D]">
+                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#166D59] text-[#A5F14D]">
                         <Truck className="h-5 w-5" />
                       </span>
                       <ShieldCheck className="h-5 w-5 text-[#DFC270]" />
@@ -192,7 +190,7 @@ export function AboutSection({ onRequestQuote }: AboutSectionProps) {
               <Button
                 onClick={onRequestQuote}
                 size="lg"
-                className="h-12 rounded-full bg-[#093424] px-6 text-sm font-semibold text-white hover:bg-[#0E4A34]"
+                className="h-12 rounded-full bg-[#0F5746] px-6 text-sm font-semibold text-white hover:bg-[#146B57]"
               >
                 Read Our Story
                 <ArrowRight className="ml-2 h-4 w-4" />

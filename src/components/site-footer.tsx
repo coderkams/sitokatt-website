@@ -11,9 +11,15 @@ interface SiteFooterProps {
 
 export function SiteFooter({ onRequestQuote }: SiteFooterProps) {
   return (
-    <footer className="bg-[#06281C] text-white">
+    <footer
+      style={{ backgroundColor: "#0F5746" }}
+      className="bg-[#0F5746] text-white"
+    >
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="mb-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-white/10 bg-[#093424] p-7 sm:flex-row sm:items-center sm:p-10">
+        <div
+          style={{ backgroundColor: "#136552" }}
+          className="mb-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-white/15 bg-[#136552] p-7 sm:flex-row sm:items-center sm:p-10"
+        >
           <div>
             <h3 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
               Ready to restock your medical facility?
@@ -46,8 +52,8 @@ export function SiteFooter({ onRequestQuote }: SiteFooterProps) {
 
         <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <div className="inline-block rounded-xl bg-white p-2.5">
-              <div className="relative h-12 w-48">
+            <div className="inline-block rounded-xl bg-white p-3">
+              <div className="relative h-16 w-60 sm:h-18 sm:w-64">
                 <Image
                   src="/images/Logo.png"
                   alt="SITOKATT LTD Logo"

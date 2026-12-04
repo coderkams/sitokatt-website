@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import {
   ArrowRight,
-  Asterisk,
   ClipboardCheck,
   PackageCheck,
   Truck,
@@ -52,7 +51,6 @@ export function ServicesSection({ onRequestQuote }: ServicesSectionProps) {
         >
           <div>
             <div className="mb-3 inline-flex items-center gap-1.5 text-xs font-bold tracking-wider text-[#093424] uppercase">
-              <Asterisk className="h-3.5 w-3.5 text-[#093424]" />
               <span>OUR SERVICES</span>
             </div>
             <h2 className="text-3xl leading-tight font-bold tracking-tight text-[#093424] sm:text-4xl">

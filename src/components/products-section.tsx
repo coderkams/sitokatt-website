@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import {
   ArrowRight,
-  Asterisk,
   BriefcaseMedical,
   Hand,
   Syringe,
@@ -55,7 +54,6 @@ export function ProductsSection({ onSelectCategory }: ProductsSectionProps) {
         >
           <div className="lg:col-span-7">
             <div className="mb-3 inline-flex items-center gap-1.5 text-xs font-bold tracking-wider text-[#093424] uppercase">
-              <Asterisk className="h-3.5 w-3.5 text-[#093424]" />
               <span>OUR PRODUCTS</span>
             </div>
             <h2 className="text-3xl leading-tight font-bold tracking-tight text-[#093424] sm:text-4xl">
@@ -83,7 +81,7 @@ export function ProductsSection({ onSelectCategory }: ProductsSectionProps) {
                 ? "border border-slate-200/90 bg-white text-[#093424]"
                 : product.variant === "gradient"
                   ? "border-0 bg-gradient-to-br from-[#DCF083] via-[#D8DA75] to-[#D2B967] text-[#093424]"
-                  : "border-0 bg-[#093424] text-white";
+                  : "border-0 bg-[#0F5746] text-white";
 
             const descClasses =
               product.variant === "dark"

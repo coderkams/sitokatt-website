@@ -98,9 +98,9 @@ export function Navbar({ onRequestQuote }: NavbarProps) {
 
       {/* Main Navigation */}
       <div className="border-b border-slate-100 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:h-22 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center gap-2.5">
-            <div className="relative h-12 w-44 overflow-hidden sm:w-48">
+            <div className="relative h-16 w-56 overflow-hidden sm:h-18 sm:w-64">
               <Image
                 src="/images/Logo.png"
                 alt="SITOKATT LTD - Your Trusted Partner in Medical Consumables"
